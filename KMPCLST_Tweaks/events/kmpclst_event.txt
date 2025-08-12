@@ -1,0 +1,10 @@
+﻿namespace = cis_culture
+
+
+eic_gov.1 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		eic_monthly_gov_change_effect = yes
+	}
+}

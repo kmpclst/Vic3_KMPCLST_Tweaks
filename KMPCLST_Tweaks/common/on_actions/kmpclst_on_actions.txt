@@ -1,0 +1,6 @@
+﻿# Root = Country
+on_monthly_pulse_country = {
+	events = {
+		eic_gov.1
+	}
+}

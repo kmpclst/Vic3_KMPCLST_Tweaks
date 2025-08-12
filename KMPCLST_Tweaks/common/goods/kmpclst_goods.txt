@@ -1,0 +1,8 @@
+services = {
+	texture = "gfx/interface/icons/goods_icons/services.dds"
+	cost = 50
+	category = staple
+	local = yes
+
+	consumption_tax_cost = 200
+}

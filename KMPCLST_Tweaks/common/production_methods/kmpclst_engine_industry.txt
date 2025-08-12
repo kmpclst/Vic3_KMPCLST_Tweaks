@@ -1,0 +1,32 @@
+﻿pm_diesel_engines = {
+	texture = "gfx/interface/icons/production_method_icons/diesel_engines.dds"
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 10
+		}
+	}
+
+	unlocking_technologies = {
+		compression_ignition
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_steel_add = 50
+			goods_input_oil_add = 30
+			goods_input_electricity_add = 30
+
+			# output goods
+			goods_output_engines_add = 120
+		}
+
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 1500
+			building_employment_machinists_add = 1500
+			building_employment_engineers_add = 1500
+		}
+	}
+}

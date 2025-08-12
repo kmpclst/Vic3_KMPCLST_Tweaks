@@ -1,0 +1,29 @@
+﻿country_disallow_work_violent_hostility_bool = {
+	boolean = yes
+	decimals = 1
+	color = neutral
+}
+
+country_disallow_work_violent_hostility_bool= {
+	boolean = yes
+	decimals = 1
+	color = neutral
+}
+
+country_disallow_work_violent_hostility_bool = {
+	boolean = yes
+	decimals = 1
+	color = neutral
+}
+
+country_disallow_work_violent_hostility_bool = {
+	boolean = yes
+	decimals = 1
+	color = neutral
+}
+
+country_disallow_work_violent_hostility_bool = {
+	boolean = yes
+	decimals = 1
+	color = neutral
+}

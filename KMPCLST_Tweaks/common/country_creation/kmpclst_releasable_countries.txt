@@ -1,0 +1,12 @@
+﻿AFG = {
+	states = {
+		STATE_KABUL
+		STATE_HERAT
+		STATE_KANDAHAR
+		STATE_CENTRAL_HIGHLANDS
+		STATE_NORTHERN_BALUCHISTAN
+		STATE_BALKH
+	}
+	required_num_states = 4
+	ai_will_do = { always = yes }
+}
